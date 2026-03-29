@@ -1,0 +1,60 @@
+symbol,date,trade_id,violation_type,remarks
+BATUSDT,2026-02-09,BATUSDT_00000520,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 12.41 USDT.
+BATUSDT,2026-02-09,BATUSDT_00000521,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 11.12 USDT.
+BATUSDT,2026-02-09,BATUSDT_00000522,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 10.68 USDT.
+BATUSDT,2026-02-09,BATUSDT_00000523,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 10.87 USDT.
+BATUSDT,2026-02-09,BATUSDT_00000524,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 11.33 USDT.
+BATUSDT,2026-02-09,BATUSDT_00000525,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 11.33 USDT.
+BATUSDT,2026-02-16,BATUSDT_00000526,coordinated_structuring,Trader trader_09 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 55.63 USDT.
+BATUSDT,2026-02-16,BATUSDT_00000527,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 44.84 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000528,coordinated_structuring,Trader trader_09 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 11.24 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000529,coordinated_structuring,Trader trader_09 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 10.91 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000530,coordinated_structuring,Trader trader_09 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 10.99 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000531,coordinated_structuring,Trader trader_09 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 11.00 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000532,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 9.54 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000533,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 10.56 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000534,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 9.66 USDT.
+BATUSDT,2026-02-23,BATUSDT_00000535,coordinated_structuring,Trader trader_10 part of a group of 2 traders running near-identical size-band trades in the same hour. Mean notional ≈ 10.19 USDT.
+DOGEUSDT,2026-02-07,DOGEUSDT_00002014,wash_trading,"IF score -0.791 (top-20% anomalous). quantity_z=4.25, price_dev_mid=52.700, trader_freq=1. No specific pump/ramp/coordinated pattern confirmed."
+DOGEUSDT,2026-02-07,DOGEUSDT_00002015,wash_trading,"IF score -0.753 (top-20% anomalous). quantity_z=2.81, price_dev_mid=26.763, trader_freq=2. No specific pump/ramp/coordinated pattern confirmed."
+DOGEUSDT,2026-02-14,DOGEUSDT_00002021,wash_trading,"IF score -0.783 (top-20% anomalous). quantity_z=4.25, price_dev_mid=35.480, trader_freq=1. No specific pump/ramp/coordinated pattern confirmed."
+DOGEUSDT,2026-02-14,DOGEUSDT_00002022,wash_trading,"IF score -0.741 (top-20% anomalous). quantity_z=3.04, price_dev_mid=19.300, trader_freq=1. No specific pump/ramp/coordinated pattern confirmed."
+ETHUSDT,2026-01-31,ETHUSDT_00002666,spoofing,Bar spike -3.750% fully reversed next bar (vol_z>3). Trader wallet_ETH0103 placed SELL (opposite to spike direction) with quantity_z=2.69. Pattern consistent with spoofing.
+LTCUSDT,2026-02-08,LTCUSDT_00001512,wash_trading,"IF score -0.679 (top-20% anomalous). quantity_z=-0.40, price_dev_mid=24.311, trader_freq=2. No specific pump/ramp/coordinated pattern confirmed."
+LTCUSDT,2026-02-12,LTCUSDT_00001455,wash_trading,"IF score -0.711 (top-20% anomalous). quantity_z=3.78, price_dev_mid=0.028, trader_freq=29. No specific pump/ramp/coordinated pattern confirmed."
+LTCUSDT,2026-02-22,LTCUSDT_00001526,wash_trading,"IF score -0.679 (top-20% anomalous). quantity_z=-0.36, price_dev_mid=62.681, trader_freq=6. No specific pump/ramp/coordinated pattern confirmed."
+SOLUSDT,2026-01-17,SOLUSDT_00002507,wash_trading,"IF score -0.686 (top-20% anomalous). quantity_z=-0.59, price_dev_mid=19.804, trader_freq=5. No specific pump/ramp/coordinated pattern confirmed."
+SOLUSDT,2026-01-24,SOLUSDT_00002509,wash_trading,"IF score -0.677 (top-20% anomalous). quantity_z=-0.49, price_dev_mid=14.958, trader_freq=3. No specific pump/ramp/coordinated pattern confirmed."
+SOLUSDT,2026-02-24,SOLUSDT_00002216,wash_trading,"IF score -0.707 (top-20% anomalous). quantity_z=4.14, price_dev_mid=-0.199, trader_freq=35. No specific pump/ramp/coordinated pattern confirmed."
+SOLUSDT,2026-02-27,SOLUSDT_00001066,wash_trading,"IF score -0.702 (top-20% anomalous). quantity_z=4.15, price_dev_mid=-0.289, trader_freq=30. No specific pump/ramp/coordinated pattern confirmed."
+SOLUSDT,2026-02-27,SOLUSDT_00001695,wash_trading,"IF score -0.680 (top-20% anomalous). quantity_z=4.17, price_dev_mid=0.054, trader_freq=28. No specific pump/ramp/coordinated pattern confirmed."
+USDCUSDT,2026-01-14,USDCUSDT_00001001,peg_break,Price deviated +0.0057 from $1.00. Volume z-score: -0.06. Snap-back to peg observed next trade — purposeful. 
+USDCUSDT,2026-01-21,USDCUSDT_00001002,wash_volume_at_peg,"Wallet (trader) trader_02 has anomalously high notional (780 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-01-21,USDCUSDT_00001003,wash_volume_at_peg,"Wallet (trader) trader_03 has anomalously high notional (765 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-01-21,USDCUSDT_00001004,wash_volume_at_peg,"Wallet (trader) trader_02 has anomalously high notional (780 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-01-21,USDCUSDT_00001005,wash_volume_at_peg,"Wallet (trader) trader_03 has anomalously high notional (765 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-01-21,USDCUSDT_00001006,wash_volume_at_peg,"Wallet (trader) trader_02 has anomalously high notional (780 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-01-21,USDCUSDT_00001007,wash_volume_at_peg,"Wallet (trader) trader_03 has anomalously high notional (765 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-01-21,USDCUSDT_00001008,wash_volume_at_peg,"Wallet (trader) trader_02 has anomalously high notional (780 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-01-21,USDCUSDT_00001009,wash_volume_at_peg,"Wallet (trader) trader_03 has anomalously high notional (765 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-02-02,USDCUSDT_00001010,peg_break,Price deviated -0.0067 from $1.00. Volume z-score: -0.25. Snap-back to peg observed next trade — purposeful. 
+USDCUSDT,2026-02-09,USDCUSDT_00001011,peg_break,Price deviated -0.0122 from $1.00. Volume z-score: 3.72. Snap-back to peg observed next trade — purposeful. 
+USDCUSDT,2026-02-16,USDCUSDT_00001012,wash_volume_at_peg,"Wallet (trader) trader_06 has anomalously high notional (462 USDT, >128 threshold) trading at peg price 1.0009."
+USDCUSDT,2026-02-16,USDCUSDT_00001013,wash_volume_at_peg,"Wallet (trader) trader_06 has anomalously high notional (462 USDT, >128 threshold) trading at peg price 0.9997."
+USDCUSDT,2026-02-16,USDCUSDT_00001014,wash_volume_at_peg,"Wallet (trader) trader_06 has anomalously high notional (462 USDT, >128 threshold) trading at peg price 1.0000."
+USDCUSDT,2026-02-16,USDCUSDT_00001015,wash_volume_at_peg,"Wallet (trader) trader_06 has anomalously high notional (462 USDT, >128 threshold) trading at peg price 1.0005."
+USDCUSDT,2026-02-16,USDCUSDT_00001018,wash_volume_at_peg,"Wallet (trader) trader_06 has anomalously high notional (462 USDT, >128 threshold) trading at peg price 1.0006."
+USDCUSDT,2026-02-23,USDCUSDT_00001019,wash_volume_at_peg,"Wallet (trader) mgr_02 has anomalously high notional (1052 USDT, >128 threshold) trading at peg price 0.9998."
+XRPUSDT,2026-02-05,XRPUSDT_00000490,chain_layering,3-hop chain: wallet_XRP0113 → wallet_XRP0110 → wallet_XRP0059. Prices: 1.17934 → 1.18324 → 1.18385. Total chain time: 77s.
+XRPUSDT,2026-02-05,XRPUSDT_00000792,chain_layering,3-hop chain: wallet_XRP0113 → wallet_XRP0110 → wallet_XRP0059. Prices: 1.17934 → 1.18324 → 1.18385. Total chain time: 77s.
+XRPUSDT,2026-02-06,XRPUSDT_00000355,ramping,"Trader wallet_XRP0046: 5 trades on 2026-02-06, 100% at monotonically rising prices (1.22434→1.50431 XRP). Artificially advancing the bid."
+XRPUSDT,2026-02-06,XRPUSDT_00000636,ramping,"Trader wallet_XRP0046: 5 trades on 2026-02-06, 100% at monotonically rising prices (1.22434→1.50431 XRP). Artificially advancing the bid."
+XRPUSDT,2026-02-06,XRPUSDT_00001155,chain_layering,3-hop chain: wallet_XRP0087 → wallet_XRP0014 → wallet_XRP0085. Prices: 1.18120 → 1.18917 → 1.19647. Total chain time: 159s.
+XRPUSDT,2026-02-06,XRPUSDT_00001451,ramping,"Trader wallet_XRP0046: 5 trades on 2026-02-06, 100% at monotonically rising prices (1.22434→1.50431 XRP). Artificially advancing the bid."
+XRPUSDT,2026-02-06,XRPUSDT_00001897,ramping,"Trader wallet_XRP0046: 5 trades on 2026-02-06, 100% at monotonically rising prices (1.22434→1.50431 XRP). Artificially advancing the bid."
+XRPUSDT,2026-02-06,XRPUSDT_00001989,chain_layering,3-hop chain: wallet_XRP0087 → wallet_XRP0014 → wallet_XRP0085. Prices: 1.18120 → 1.18917 → 1.19647. Total chain time: 159s.
+XRPUSDT,2026-02-06,XRPUSDT_00002110,ramping,"Trader wallet_XRP0046: 5 trades on 2026-02-06, 100% at monotonically rising prices (1.22434→1.50431 XRP). Artificially advancing the bid."
+XRPUSDT,2026-02-15,XRPUSDT_00000634,chain_layering,3-hop chain: wallet_XRP0105 → wallet_XRP0031 → wallet_XRP0064. Prices: 1.57386 → 1.58277 → 1.58396. Total chain time: 208s.
+XRPUSDT,2026-02-15,XRPUSDT_00000802,chain_layering,3-hop chain: wallet_XRP0002 → wallet_XRP0016 → wallet_XRP0025. Prices: 1.63237 → 1.63776 → 1.64495. Total chain time: 160s.
+XRPUSDT,2026-02-15,XRPUSDT_00002238,chain_layering,3-hop chain: wallet_XRP0105 → wallet_XRP0031 → wallet_XRP0064. Prices: 1.57386 → 1.58277 → 1.58396. Total chain time: 208s.
+XRPUSDT,2026-02-15,XRPUSDT_00002434,chain_layering,3-hop chain: wallet_XRP0002 → wallet_XRP0016 → wallet_XRP0025. Prices: 1.63237 → 1.63776 → 1.64495. Total chain time: 160s.
